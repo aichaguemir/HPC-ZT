@@ -1,0 +1,7 @@
+P1.7 test 3 - run metadata
+LOCAL TIME: 2026-12-11 17:02:09 CET   UTC: 2026-12-11 16:02:09
+FROM HOST : <USER> (<IP>)
+kernel          : Linux 7.0.0-44-generic
+route to master : <LSF_MASTER_IP_REDACTED> via <IP> dev wlo1 src <IP> uid 1000 
+route to node   : Error: any valid prefix is expected rather than "COMPUTE_NODE_01".
+ports           : LIM=7869 RES=6878 SBD=6882 MBD=6881 (TCP only)

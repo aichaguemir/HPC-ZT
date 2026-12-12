@@ -1,0 +1,12 @@
+{
+  "user": "<USER>",
+  "n": 3,
+  "twofa": false,
+  "expires_in": 300,
+  "start_utc": "2026-12-11T12:41:22Z",
+  "git_head": "22a8c5e74268d303620f31b2c5a9376d9e8b4b7e",
+  "git_dirty": true,
+  "relogins": 0,
+  "end_utc": "2026-12-11T12:41:52Z",
+  "ok": 3
+}

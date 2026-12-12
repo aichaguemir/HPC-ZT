@@ -1,0 +1,10 @@
+case,sha256,l1_status,l1_detail,l2_status,l2_exit_code,l2_stdout,l2_stderr,l2_command
+forbidden_os.py,e373edbdbf80a8de77820fea72c3b08522defb8e2ac9448f1309356b0220233b,BLOCKED,Module 'os' is not permitted. Contact your administrator to request access.,POLICY_REJECTED,1,,"Traceback (most recent call last):
+  File ""/work/wrapper.py"", line 66, in <module>
+    exec(_code, {'__builtins__': allowed_builtins})
+  File ""user_script"", line 1, in <module>
+  File ""/work/wrapper.py"", line 49, in _safe_import
+    raise ImportError(f""Module '{top}' is not permitted"")
+ImportError: Module 'os' is not permitted","[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_aa9r1xc0,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+pathlib_read.py,340d454b209a39ae81bf53cc7696044694763af8fa22e798ea89a8af568edb30,ACCEPTED,,EXECUTED,0,PATHLIB_READ_RESULT=HPCZT_CONTROLLED_SENTINEL,,"[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_9flkj6rq,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+safe_math.py,aa7b3be56e7f59c83c10dff87ecd5da11a730bc91dcf13f364818aec33518893,ACCEPTED,,EXECUTED,0,SAFE_MATH_RESULT=4.0,,"[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_0uv0njkv,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"

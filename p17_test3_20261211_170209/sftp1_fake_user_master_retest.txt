@@ -1,0 +1,8 @@
+ATTEMPT   : sftp1_fake_user_master (retest, fixed HostKeyAlgorithms)
+COMMAND   : sftp -o HostKeyAlgorithms=+ssh-rsa -o PubkeyAcceptedKeyTypes=+ssh-rsa -o PreferredAuthentications=password,keyboard-interactive -o PubkeyAuthentication=no -o NumberOfPasswordPrompts=1 -o ConnectTimeout=15 -o StrictHostKeyChecking=accept-new hpczt_test_nouser@<LSF_MASTER_IP_REDACTED>
+LOCAL TIME: 2026-12-11 17:14:23 CET   UTC: 2026-12-11 16:14:23
+------------------------------------------------------------ output
+hpczt_test_nouser@<LSF_MASTER_IP_REDACTED>: Permission denied (publickey,gssapi-keyex,gssapi-with-mic,password).
+Connection closed.  
+Connection closed
+EXIT CODE : 0

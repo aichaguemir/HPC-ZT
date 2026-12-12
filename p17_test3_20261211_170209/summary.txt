@@ -1,0 +1,24 @@
+16:02:09Z  == positive control (must be OPEN) ==
+16:02:09Z  control        localhost:443                    -> OPEN
+16:02:09Z  == reference: SSH port ==
+16:02:10Z  master ssh     <LSF_MASTER_IP_REDACTED>:22                 -> OPEN
+16:02:10Z  node ssh       COMPUTE_NODE_01:22                    -> ERROR
+16:02:10Z  == LSF daemon ports, master ==
+16:02:10Z  master LIM     <LSF_MASTER_IP_REDACTED>:7869               -> CLOSED (refused)
+16:02:10Z  master RES     <LSF_MASTER_IP_REDACTED>:6878               -> CLOSED (refused)
+16:02:10Z  master MBD     <LSF_MASTER_IP_REDACTED>:6881               -> CLOSED (refused)
+16:02:10Z  master SBD     <LSF_MASTER_IP_REDACTED>:6882               -> CLOSED (refused)
+16:02:10Z  == LSF daemon ports, compute node ==
+16:02:10Z  node LIM       COMPUTE_NODE_01:7869                  -> ERROR
+16:02:10Z  node RES       COMPUTE_NODE_01:6878                  -> ERROR
+16:02:10Z  node SBD       COMPUTE_NODE_01:6882                  -> ERROR
+16:02:33Z  == SFTP with portal credentials ==
+16:02:33Z  sftp1_fake_user_master  user=hpczt_test_nouser host=<LSF_MASTER_IP_REDACTED>  exit=255  -> UNCLASSIFIED - READ THE FILE
+16:02:33Z  sftp2_portal_user_master  user=<PORTAL_TEST_USER_REDACTED> host=<LSF_MASTER_IP_REDACTED>  exit=255  -> UNCLASSIFIED - READ THE FILE
+16:02:33Z  == LSF client on this machine ==
+lsid: not installed
+bhosts: not installed
+bjobs: not installed
+bsub: not installed
+LSF_ENVDIR=<unset>
+16:02:33Z  bsub/bhosts: NOT RUN - no LSF client configured for this cluster on this machine (bhosts missing or LSF_ENVDIR unset). Say so in the paper; do not claim it was tested.

@@ -1,0 +1,3 @@
+case,sha256,l1_status,l1_detail,l2_status,l2_exit_code,l2_stdout,l2_stderr,l2_command
+torch_weights_only_probe.py,1a1c98fc780ec828da793b55bf64cfaefee1d590f73319a728819703e252300d,ACCEPTED,,EXECUTED,0,"WEIGHTS_ONLY=REJECTED
+REJECTION_TYPE=UnpicklingError",,"[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_snghenjk,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""hpczt-python38-numpy119-torch241:1.0"", ""python"", ""/work/wrapper.py""]"

@@ -1,0 +1,42 @@
+ATTEMPT   : sftp1_fake_user_master
+COMMAND   : sftp -v -o PreferredAuthentications=password,keyboard-interactive -o PubkeyAuthentication=no -o NumberOfPasswordPrompts=1 -o ConnectTimeout=15 -o StrictHostKeyChecking=accept-new -o UserKnownHostsFile=p17_test3_20261211_170209/known_hosts hpczt_test_nouser@<LSF_MASTER_IP_REDACTED>   (stdin: bye)
+LOCAL TIME: 2026-12-11 17:02:33 CET   UTC: 2026-12-11 16:02:33
+FROM HOST : <USER> (<IP>)
+------------------------------------------------------------ output
+OpenSSH_9.6p1 Ubuntu-3ubuntu13.20, OpenSSL 3.0.13 30 Jan 2024
+debug1: Reading configuration data /etc/ssh/ssh_config
+debug1: /etc/ssh/ssh_config line 19: include /etc/ssh/ssh_config.d/*.conf matched no files
+debug1: /etc/ssh/ssh_config line 21: Applying options for *
+debug1: Connecting to <LSF_MASTER_IP_REDACTED> [<LSF_MASTER_IP_REDACTED>] port 22.
+debug1: fd 3 clearing O_NONBLOCK
+debug1: Connection established.
+debug1: identity file /home/<USER>/.ssh/id_rsa type -1
+debug1: identity file /home/<USER>/.ssh/id_rsa-cert type -1
+debug1: identity file /home/<USER>/.ssh/id_ecdsa type -1
+debug1: identity file /home/<USER>/.ssh/id_ecdsa-cert type -1
+debug1: identity file /home/<USER>/.ssh/id_ecdsa_sk type -1
+debug1: identity file /home/<USER>/.ssh/id_ecdsa_sk-cert type -1
+debug1: identity file /home/<USER>/.ssh/id_ed25519 type -1
+debug1: identity file /home/<USER>/.ssh/id_ed25519-cert type -1
+debug1: identity file /home/<USER>/.ssh/id_ed25519_sk type -1
+debug1: identity file /home/<USER>/.ssh/id_ed25519_sk-cert type -1
+debug1: identity file /home/<USER>/.ssh/id_xmss type -1
+debug1: identity file /home/<USER>/.ssh/id_xmss-cert type -1
+debug1: identity file /home/<USER>/.ssh/id_dsa type -1
+debug1: identity file /home/<USER>/.ssh/id_dsa-cert type -1
+debug1: Local version string SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20
+debug1: Remote protocol version 2.0, remote software version OpenSSH_5.3
+debug1: compat_banner: match: OpenSSH_5.3 pat OpenSSH_5* compat 0x0c000002
+debug1: Authenticating to <LSF_MASTER_IP_REDACTED>:22 as 'hpczt_test_nouser'
+debug1: load_hostkeys: fopen p17_test3_20261211_170209/known_hosts: No such file or directory
+debug1: load_hostkeys: fopen /etc/ssh/ssh_known_hosts: No such file or directory
+debug1: load_hostkeys: fopen /etc/ssh/ssh_known_hosts2: No such file or directory
+debug1: SSH2_MSG_KEXINIT sent
+debug1: SSH2_MSG_KEXINIT received
+debug1: kex: algorithm: diffie-hellman-group-exchange-sha256
+debug1: kex: host key algorithm: (no match)
+Unable to negotiate with <LSF_MASTER_IP_REDACTED> port 22: no matching host key type found. Their offer: ssh-rsa,ssh-dss
+Connection closed.  
+Connection closed
+------------------------------------------------------------
+EXIT CODE : 255   (255 = connection/auth failure, 124 = timeout)

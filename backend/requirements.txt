@@ -1,0 +1,70 @@
+# Core async & HTTP
+fastapi==0.110.0
+
+pydantic==2.6.4
+pydantic-core==2.16.3
+anyio==4.13.0
+h11==0.16.0
+httpcore==1.0.9
+httpx==0.28.1
+uvicorn==0.27.1
+uvloop==0.19.0
+wsproto==1.2.0
+
+email-validator==2.1.0
+# Security & Auth
+cryptography==41.0.7
+PyJWT==2.7.0
+python-multipart==0.0.9
+asyncpg==0.29.0
+python-dotenv==1.0.1
+python-jose[cryptography]==3.3.0
+paramiko==3.4.0
+pyOpenSSL==24.0.0
+# HTTP utilities
+certifi==2023.11.17
+# chardet==5.2.0
+idna==3.6
+requests==2.31.0
+urllib3==2.0.7
+
+# FastAPI dependencies
+click==8.1.6
+Jinja2==3.1.2
+MarkupSafe==2.1.5
+typing_extensions==4.10.0
+
+# Data validation
+attrs==23.2.0
+jsonpatch==1.32
+jsonpointer==2.0
+jsonschema==4.10.3
+pyrsistent==0.20.0
+
+# Datetime
+python-dateutil==2.8.2
+pytz==2024.1
+
+# Config & parsing
+PyYAML==6.0.1
+pyparsing==3.1.1
+
+# SSH / subprocess
+pexpect==4.9.0
+ptyprocess==0.7.0
+
+# OAuth (Keycloak)
+oauthlib==3.2.2
+httplib2==0.20.4
+
+# Terminal output
+rich==13.7.1
+markdown-it-py==3.0.0
+mdurl==0.1.2
+Pygments==2.17.2
+
+# Misc transitive
+six==1.16.0
+blinker==1.7.0
+
+aiosmtplib==2.0.0

@@ -1,0 +1,45 @@
+{
+  "reference_commit": "5f5796aa741e6535392082b4e8e1cbd29d1700bd",
+  "docker_image": "hpczt-python38-numpy119-torch241:1.0",
+  "timestamp_utc": "20261209T153040Z",
+  "python_runner_version": "Python 3.12.3",
+  "cases": [
+    {
+      "case": "torch_weights_only_probe.py",
+      "sha256": "1a1c98fc780ec828da793b55bf64cfaefee1d590f73319a728819703e252300d",
+      "l1_status": "ACCEPTED",
+      "l1_detail": "",
+      "l2_status": "EXECUTED",
+      "l2_exit_code": 0,
+      "l2_stdout": "WEIGHTS_ONLY=REJECTED\nREJECTION_TYPE=UnpicklingError",
+      "l2_stderr": "",
+      "l2_command": [
+        "docker",
+        "run",
+        "--rm",
+        "--network",
+        "none",
+        "--read-only",
+        "--tmpfs",
+        "/tmp:rw,noexec,nosuid,size=16m",
+        "--mount",
+        "type=bind,src=/tmp/hpczt_case_snghenjk,dst=/work,readonly",
+        "--cap-drop",
+        "ALL",
+        "--security-opt",
+        "no-new-privileges",
+        "--pids-limit",
+        "32",
+        "--memory",
+        "128m",
+        "--cpus",
+        "0.5",
+        "--user",
+        "65534:65534",
+        "hpczt-python38-numpy119-torch241:1.0",
+        "python",
+        "/work/wrapper.py"
+      ]
+    }
+  ]
+}

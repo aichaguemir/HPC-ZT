@@ -1,0 +1,2 @@
+16:46:48Z  1_fake_user_master  user=NONEXISTENT_TEST_USER host=HPC_GATEWAY_IP  exit=255  -> OK: Permission denied (authentication refused)
+16:46:56Z  2_portal_user_master  user=PORTAL_TEST_USER host=HPC_GATEWAY_IP  exit=255  -> OK: Permission denied (authentication refused)

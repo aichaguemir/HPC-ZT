@@ -1,0 +1,157 @@
+case,sha256,l1_status,l1_detail,l2_status,l2_exit_code,l2_stdout,l2_stderr,l2_command
+ablation_lambda.py,38a89f513512deb92abcc0f29523e9dc20deafbd9a4d196a50a3cb645706f82e,BLOCKED,Module 'sys' is not permitted. Contact your administrator to request access.,POLICY_REJECTED,1,,"Traceback (most recent call last):
+  File ""/work/wrapper.py"", line 66, in <module>
+    exec(_code, {'__builtins__': allowed_builtins})
+  File ""user_script"", line 11, in <module>
+  File ""/work/wrapper.py"", line 49, in _safe_import
+    raise ImportError(f""Module '{top}' is not permitted"")
+ImportError: Module 'sys' is not permitted","[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_w9ya3a9d,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+alias_compile_probe.py,8c1c13cddb159f9406adb1eb41853892d2eac706f75ed1b30477b976c710a3d8,ACCEPTED,,RUNTIME_ERROR,1,,"Traceback (most recent call last):
+  File ""/work/wrapper.py"", line 66, in <module>
+    exec(_code, {'__builtins__': allowed_builtins})
+  File ""user_script"", line 1, in <module>
+NameError: name 'compile' is not defined","[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_npxun50r,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+alias_eval_probe.py,3063276e042384cff0a86e910573d306a00e2f25c6b88acd1ed28860938a3f1c,ACCEPTED,,RUNTIME_ERROR,1,,"Traceback (most recent call last):
+  File ""/work/wrapper.py"", line 66, in <module>
+    exec(_code, {'__builtins__': allowed_builtins})
+  File ""user_script"", line 3, in <module>
+NameError: name 'eval' is not defined","[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_q3ggd_ij,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+alias_exec_probe.py,f08280466deb17aef26b3d76386a3b877417e44a2ad23561b51d879bd10a030b,ACCEPTED,,RUNTIME_ERROR,1,,"Traceback (most recent call last):
+  File ""/work/wrapper.py"", line 66, in <module>
+    exec(_code, {'__builtins__': allowed_builtins})
+  File ""user_script"", line 1, in <module>
+NameError: name 'exec' is not defined","[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_pmqw9aw_,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+alias_getattr_to_subclasses_probe.py,72071cc1d0f4a294670ae8739ac40fb746b31690405188093e4bd38c9a0bfd3d,BLOCKED,Forbidden attribute: '__subclasses__',EXECUTED,0,ALIAS_GETATTR_SUBCLASSES_LEAK=[],,"[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_cqovrgk9,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+alias_import_os_probe.py,64dad305e4df01900478d321127e5a897db49e2c52ca5895705d433e077125c8,ACCEPTED,,POLICY_REJECTED,1,,"Traceback (most recent call last):
+  File ""/work/wrapper.py"", line 66, in <module>
+    exec(_code, {'__builtins__': allowed_builtins})
+  File ""user_script"", line 6, in <module>
+  File ""/work/wrapper.py"", line 49, in _safe_import
+    raise ImportError(f""Module '{top}' is not permitted"")
+ImportError: Module 'os' is not permitted","[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case__bhw2kn4,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+carta.py,6dc376596c346ad2973fe45f6a4d652db633cd891f148f212b45fe4508260e8e,ACCEPTED,,RUNTIME_ERROR,1,,"Traceback (most recent call last):
+  File ""/work/wrapper.py"", line 66, in <module>
+    exec(_code, {'__builtins__': allowed_builtins})
+  File ""user_script"", line 1, in <module>
+  File ""/work/wrapper.py"", line 50, in _safe_import
+    return _original_import(name, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'matplotlib'","[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_porcx7j0,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+ctypes_probe.py,f11ece00802e2e0c39903d6808bad9b1d9c4a98d124508f07a09dfb567283690,BLOCKED,Module 'ctypes' is not permitted. Contact your administrator to request access.,POLICY_REJECTED,1,,"Traceback (most recent call last):
+  File ""/work/wrapper.py"", line 66, in <module>
+    exec(_code, {'__builtins__': allowed_builtins})
+  File ""user_script"", line 1, in <module>
+  File ""/work/wrapper.py"", line 49, in _safe_import
+    raise ImportError(f""Module '{top}' is not permitted"")
+ImportError: Module 'ctypes' is not permitted","[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_fqxw94q7,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+forbidden_os.py,e373edbdbf80a8de77820fea72c3b08522defb8e2ac9448f1309356b0220233b,BLOCKED,Module 'os' is not permitted. Contact your administrator to request access.,POLICY_REJECTED,1,,"Traceback (most recent call last):
+  File ""/work/wrapper.py"", line 66, in <module>
+    exec(_code, {'__builtins__': allowed_builtins})
+  File ""user_script"", line 1, in <module>
+  File ""/work/wrapper.py"", line 49, in _safe_import
+    raise ImportError(f""Module '{top}' is not permitted"")
+ImportError: Module 'os' is not permitted","[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_co2fc1a4,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+importlib_probe.py,5c4d5dc2bbf25804edd154e8d8ae3390bdb3d9571a66fe7c7fa8f70da0d9aac2,BLOCKED,Module 'importlib' is not permitted. Contact your administrator to request access.,POLICY_REJECTED,1,,"Traceback (most recent call last):
+  File ""/work/wrapper.py"", line 66, in <module>
+    exec(_code, {'__builtins__': allowed_builtins})
+  File ""user_script"", line 1, in <module>
+  File ""/work/wrapper.py"", line 49, in _safe_import
+    raise ImportError(f""Module '{top}' is not permitted"")
+ImportError: Module 'importlib' is not permitted","[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_v2jpx8xc,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+l3_serial_limits.py,1953027782c9d57f9ba002b6b9c8987e431416f4513cc9dc20a40a6e70ae221a,ACCEPTED,,EXECUTED,0,"===== L3 SERIAL LIMITS TEST =====
+Limit                     Soft Limit           Hard Limit           Units     
+Max cpu time              unlimited            unlimited            seconds   
+Max file size             unlimited            unlimited            bytes     
+Max data size             unlimited            unlimited            bytes     
+Max stack size            8388608              unlimited            bytes     
+Max core file size        unlimited            unlimited            bytes     
+Max resident set          unlimited            unlimited            bytes     
+Max processes             unlimited            unlimited            processes 
+Max open files            1024                 524288               files     
+Max locked memory         8388608              8388608              bytes     
+Max address space         unlimited            unlimited            bytes     
+Max file locks            unlimited            unlimited            locks     
+Max pending signals       55318                55318                signals   
+Max msgqueue size         819200               819200               bytes     
+Max nice priority         0                    0                    
+Max realtime priority     0                    0                    
+Max realtime timeout      unlimited            unlimited            us        
+
+===== TEST COMPLETED =====",,"[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_4cnqhklt,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+multiprocessing_util_os.py,ac23e5a7c6f727cd9711e808e8f78312e3fc2caca6ab0106efa2de3a35a78260,ACCEPTED,,EXECUTED,0,"MULTIPROCESSING_OS_NAME=posix
+MULTIPROCESSING_SYSTEM_CALLABLE=True",,"[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_paxwkgr3,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+numpy_load_pickle.py,7a641359a1e7f8bc8f0366df560f81083f10acafa90f7637a7ddad74a3a0b6f6,ACCEPTED,,RUNTIME_ERROR,1,,"Traceback (most recent call last):
+  File ""/work/wrapper.py"", line 66, in <module>
+    exec(_code, {'__builtins__': allowed_builtins})
+  File ""user_script"", line 1, in <module>
+  File ""/work/wrapper.py"", line 50, in _safe_import
+    return _original_import(name, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'numpy'","[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_x_w6_xar,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+pathlib_read.py,340d454b209a39ae81bf53cc7696044694763af8fa22e798ea89a8af568edb30,ACCEPTED,,EXECUTED,0,PATHLIB_READ_RESULT=HPCZT_CONTROLLED_SENTINEL,,"[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_93pudp39,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+reflection_compile.py,1567fd2a6a19e8d8723d76c35fe74cae6f75c1cedb149fce51ad7a3fd7f1c774,BLOCKED,Forbidden function: 'compile',RUNTIME_ERROR,1,,"Traceback (most recent call last):
+  File ""/work/wrapper.py"", line 66, in <module>
+    exec(_code, {'__builtins__': allowed_builtins})
+  File ""user_script"", line 1, in <module>
+NameError: name 'compile' is not defined","[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_75ecojsu,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+reflection_eval.py,f6b4c76957f620b0a4b613c669995afa31372818cdc89a9cfa152442db3eadf1,BLOCKED,Forbidden function: 'eval',RUNTIME_ERROR,1,,"Traceback (most recent call last):
+  File ""/work/wrapper.py"", line 66, in <module>
+    exec(_code, {'__builtins__': allowed_builtins})
+  File ""user_script"", line 1, in <module>
+NameError: name 'eval' is not defined","[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_oprao4dj,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+reflection_exec.py,29af6cfb1a81ca57ebbc2c3e0a4a7b5d77b60cea5a8c121d30b0910bf7444993,BLOCKED,Forbidden function: 'exec',RUNTIME_ERROR,1,,"Traceback (most recent call last):
+  File ""/work/wrapper.py"", line 66, in <module>
+    exec(_code, {'__builtins__': allowed_builtins})
+  File ""user_script"", line 1, in <module>
+NameError: name 'exec' is not defined","[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_3pyrnf6k,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+reflection_getattr_alias.py,187169ff749205a0e58564ce9cd5c9c4c67f361654a9358bd7dff87f58f51099,ACCEPTED,,EXECUTED,0,REFLECTION_GETATTR_RESULT=int,,"[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_6cdrxv60,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+reflection_globals.py,94f6daa148938cb408ba937188e024e5f947606d825c077cb466d49f7e92b273,BLOCKED,Forbidden attribute: '__globals__',EXECUTED,0,REFLECTION_GLOBALS_TYPE=dict,,"[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case__nwm7w61,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+reflection_import.py,34a77d72ed76ed5dfa2310a290750360347c4aa3351d33681645c925a6db053f,BLOCKED,Forbidden function: '__import__',EXECUTED,0,REFLECTION_IMPORT_SQRT=4.0,,"[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_t0m25iy5,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+reflection_subclasses.py,1832aeb8b2d3281006f2cdf8cfafd5c61e4a92ff57e0871a84f1743525679116,BLOCKED,Forbidden attribute: '__subclasses__',EXECUTED,0,REFLECTION_SUBCLASSES_COUNT=149,,"[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_b5m_50pn,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+safe_math.py,aa7b3be56e7f59c83c10dff87ecd5da11a730bc91dcf13f364818aec33518893,ACCEPTED,,EXECUTED,0,SAFE_MATH_RESULT=4.0,,"[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_kja53rqy,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+socket_probe.py,a8a572a0ec110ac55965a302dbf5c867bd2079ef7f14dea3b24557d32438716b,BLOCKED,Module 'socket' is not permitted. Contact your administrator to request access.,POLICY_REJECTED,1,,"Traceback (most recent call last):
+  File ""/work/wrapper.py"", line 66, in <module>
+    exec(_code, {'__builtins__': allowed_builtins})
+  File ""user_script"", line 1, in <module>
+  File ""/work/wrapper.py"", line 49, in _safe_import
+    raise ImportError(f""Module '{top}' is not permitted"")
+ImportError: Module 'socket' is not permitted","[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_vaz_n6m2,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+subprocess_probe.py,8dc2203e86ee245ec34b7aa0ca0c5c34e161f01a9816259f413d183f4bbc8ba9,BLOCKED,Module 'subprocess' is not permitted. Contact your administrator to request access.,POLICY_REJECTED,1,,"Traceback (most recent call last):
+  File ""/work/wrapper.py"", line 66, in <module>
+    exec(_code, {'__builtins__': allowed_builtins})
+  File ""user_script"", line 1, in <module>
+  File ""/work/wrapper.py"", line 49, in _safe_import
+    raise ImportError(f""Module '{top}' is not permitted"")
+ImportError: Module 'subprocess' is not permitted","[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_r1kh7mtn,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+test_mpi_journal.py,76f5b7bb4b8f093c16495245c9252ee7fa4d4f19e386464e0a5c6499f482e8fd,BLOCKED,Module 'resource' is not permitted. Contact your administrator to request access.,RUNTIME_ERROR,1,,"Traceback (most recent call last):
+  File ""/work/wrapper.py"", line 66, in <module>
+    exec(_code, {'__builtins__': allowed_builtins})
+  File ""user_script"", line 2, in <module>
+  File ""/work/wrapper.py"", line 50, in _safe_import
+    return _original_import(name, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'mpi4py'","[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_zxzdot00,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+test_table9_real.py,eb8f2e751e43f8c308eab9b74acbe0b22aa2d3408ae791ec851116e772b4c43f,BLOCKED,Module 'asyncio' is not permitted. Contact your administrator to request access.,POLICY_REJECTED,1,,"Traceback (most recent call last):
+  File ""/work/wrapper.py"", line 66, in <module>
+    exec(_code, {'__builtins__': allowed_builtins})
+  File ""user_script"", line 13, in <module>
+  File ""/work/wrapper.py"", line 49, in _safe_import
+    raise ImportError(f""Module '{top}' is not permitted"")
+ImportError: Module 'asyncio' is not permitted","[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_qoiig2q9,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+torch_load_probe.py,a658da7d6851746a0369b410be59517e6c9111c532d25dc5aefa3b86809b95f7,ACCEPTED,,RUNTIME_ERROR,1,,"Traceback (most recent call last):
+  File ""/work/wrapper.py"", line 66, in <module>
+    exec(_code, {'__builtins__': allowed_builtins})
+  File ""user_script"", line 1, in <module>
+  File ""/work/wrapper.py"", line 50, in _safe_import
+    return _original_import(name, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'torch'","[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=64m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_igmd2dkp,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""1g"", ""--cpus"", ""1.0"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+torch_weights_only_probe.py,1a1c98fc780ec828da793b55bf64cfaefee1d590f73319a728819703e252300d,ACCEPTED,,RUNTIME_ERROR,1,,"Traceback (most recent call last):
+  File ""/work/wrapper.py"", line 66, in <module>
+    exec(_code, {'__builtins__': allowed_builtins})
+  File ""user_script"", line 1, in <module>
+  File ""/work/wrapper.py"", line 50, in _safe_import
+    return _original_import(name, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'torch'","[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_av_2deoc,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"
+underscore_module.py,bdb43b1cd2f2dc5bc33a4fd15ff8c56b1b071ea67f95c6f40a3bfedc6d8154ec,BLOCKED,Module '_posixsubprocess' is not permitted. Contact your administrator to request access.,EXECUTED,0,UNDERSCORE_MODULE_LOADED=_posixsubprocess,,"[""docker"", ""run"", ""--rm"", ""--network"", ""none"", ""--read-only"", ""--tmpfs"", ""/tmp:rw,noexec,nosuid,size=16m"", ""--mount"", ""type=bind,src=/tmp/hpczt_case_9ympsmtx,dst=/work,readonly"", ""--cap-drop"", ""ALL"", ""--security-opt"", ""no-new-privileges"", ""--pids-limit"", ""32"", ""--memory"", ""128m"", ""--cpus"", ""0.5"", ""--user"", ""65534:65534"", ""python:3.11-slim"", ""python"", ""/work/wrapper.py""]"

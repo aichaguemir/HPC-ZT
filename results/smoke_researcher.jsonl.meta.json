@@ -1,0 +1,12 @@
+{
+  "user": "<PORTAL_TEST_USER_REDACTED>",
+  "n": 2,
+  "twofa": true,
+  "expires_in": 300,
+  "start_utc": "2026-12-11T12:47:15Z",
+  "git_head": "22a8c5e74268d303620f31b2c5a9376d9e8b4b7e",
+  "git_dirty": true,
+  "relogins": 0,
+  "end_utc": "2026-12-11T12:47:37Z",
+  "ok": 2
+}

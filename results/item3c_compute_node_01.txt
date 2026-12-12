@@ -1,0 +1,21 @@
+Item 3c — Compute-node direct-access test
+Date: 2026-12-11
+
+Target: COMPUTE_NODE_01
+IP: <COMPUTE_NODE_01_IP_REDACTED>
+
+LSF configuration:
+LSF_LIM_PORT=7869
+LSF_RES_PORT=6878
+
+Direct laptop connectivity:
+TCP/22: timeout
+TCP/7869: timeout
+TCP/6878: timeout
+
+Control test:
+SSH through gateway to COMPUTE_NODE_01: successful
+
+Conclusion:
+Direct access to the tested compute-node SSH/SFTP and LSF ports
+was unavailable from the tested user-network path.

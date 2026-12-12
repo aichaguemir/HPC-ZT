@@ -1,0 +1,5 @@
+lsid: not installed
+bhosts: not installed
+bjobs: not installed
+bsub: not installed
+LSF_ENVDIR=<unset>

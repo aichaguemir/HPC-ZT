@@ -1,0 +1,13 @@
+FROM python:3.8.20-slim-bullseye
+
+RUN python -m pip install --no-cache-dir --upgrade \
+    "pip<25"
+
+RUN python -m pip install --no-cache-dir \
+    numpy==1.19.2
+
+RUN python -m pip install --no-cache-dir \
+    torch==2.4.1 \
+    --extra-index-url https://download.pytorch.org/whl/cpu
+
+CMD ["python", "--version"]

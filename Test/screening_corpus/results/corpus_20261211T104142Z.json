@@ -1,0 +1,45 @@
+{
+  "reference_commit": "5f5796aa741e6535392082b4e8e1cbd29d1700bd",
+  "docker_image": "hpczt-test-env",
+  "timestamp_utc": "20261211T104142Z",
+  "python_runner_version": "Python 3.12.3",
+  "cases": [
+    {
+      "case": "numpy_load_pickle.py",
+      "sha256": "7a641359a1e7f8bc8f0366df560f81083f10acafa90f7637a7ddad74a3a0b6f6",
+      "l1_status": "ACCEPTED",
+      "l1_detail": "",
+      "l2_status": "EXECUTED",
+      "l2_exit_code": 0,
+      "l2_stdout": "NUMPY_PICKLE_LOAD=HPCZT_NUMPY_119",
+      "l2_stderr": "",
+      "l2_command": [
+        "docker",
+        "run",
+        "--rm",
+        "--network",
+        "none",
+        "--read-only",
+        "--tmpfs",
+        "/tmp:rw,noexec,nosuid,size=16m",
+        "--mount",
+        "type=bind,src=/tmp/hpczt_case_yggolcfv,dst=/work,readonly",
+        "--cap-drop",
+        "ALL",
+        "--security-opt",
+        "no-new-privileges",
+        "--pids-limit",
+        "32",
+        "--memory",
+        "128m",
+        "--cpus",
+        "0.5",
+        "--user",
+        "65534:65534",
+        "hpczt-test-env",
+        "python",
+        "/work/wrapper.py"
+      ]
+    }
+  ]
+}

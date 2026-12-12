@@ -1,0 +1,68 @@
+PROBE     : control localhost:443
+COMMAND   : timeout 6 bash -c 'exec 3<>/dev/tcp/localhost/443'
+LOCAL TIME: 2026-12-11 17:02:09 CET   UTC: 2026-12-11 16:02:09
+EXIT CODE : 0   (0 open, 1 refused, 124 timeout)
+OUTPUT    : <none>
+
+PROBE     : master ssh <LSF_MASTER_IP_REDACTED>:22
+COMMAND   : timeout 6 bash -c 'exec 3<>/dev/tcp/<LSF_MASTER_IP_REDACTED>/22'
+LOCAL TIME: 2026-12-11 17:02:10 CET   UTC: 2026-12-11 16:02:10
+EXIT CODE : 0   (0 open, 1 refused, 124 timeout)
+OUTPUT    : <none>
+
+PROBE     : node ssh COMPUTE_NODE_01:22
+COMMAND   : timeout 6 bash -c 'exec 3<>/dev/tcp/COMPUTE_NODE_01/22'
+LOCAL TIME: 2026-12-11 17:02:10 CET   UTC: 2026-12-11 16:02:10
+EXIT CODE : 1   (0 open, 1 refused, 124 timeout)
+OUTPUT    : bash: line 1: COMPUTE_NODE_01: Temporary failure in name resolution
+bash: line 1: /dev/tcp/COMPUTE_NODE_01/22: Invalid argument
+
+PROBE     : master LIM <LSF_MASTER_IP_REDACTED>:7869
+COMMAND   : timeout 6 bash -c 'exec 3<>/dev/tcp/<LSF_MASTER_IP_REDACTED>/7869'
+LOCAL TIME: 2026-12-11 17:02:10 CET   UTC: 2026-12-11 16:02:10
+EXIT CODE : 1   (0 open, 1 refused, 124 timeout)
+OUTPUT    : bash: connect: Connection refused
+bash: line 1: /dev/tcp/<LSF_MASTER_IP_REDACTED>/7869: Connection refused
+
+PROBE     : master RES <LSF_MASTER_IP_REDACTED>:6878
+COMMAND   : timeout 6 bash -c 'exec 3<>/dev/tcp/<LSF_MASTER_IP_REDACTED>/6878'
+LOCAL TIME: 2026-12-11 17:02:10 CET   UTC: 2026-12-11 16:02:10
+EXIT CODE : 1   (0 open, 1 refused, 124 timeout)
+OUTPUT    : bash: connect: Connection refused
+bash: line 1: /dev/tcp/<LSF_MASTER_IP_REDACTED>/6878: Connection refused
+
+PROBE     : master MBD <LSF_MASTER_IP_REDACTED>:6881
+COMMAND   : timeout 6 bash -c 'exec 3<>/dev/tcp/<LSF_MASTER_IP_REDACTED>/6881'
+LOCAL TIME: 2026-12-11 17:02:10 CET   UTC: 2026-12-11 16:02:10
+EXIT CODE : 1   (0 open, 1 refused, 124 timeout)
+OUTPUT    : bash: connect: Connection refused
+bash: line 1: /dev/tcp/<LSF_MASTER_IP_REDACTED>/6881: Connection refused
+
+PROBE     : master SBD <LSF_MASTER_IP_REDACTED>:6882
+COMMAND   : timeout 6 bash -c 'exec 3<>/dev/tcp/<LSF_MASTER_IP_REDACTED>/6882'
+LOCAL TIME: 2026-12-11 17:02:10 CET   UTC: 2026-12-11 16:02:10
+EXIT CODE : 1   (0 open, 1 refused, 124 timeout)
+OUTPUT    : bash: connect: Connection refused
+bash: line 1: /dev/tcp/<LSF_MASTER_IP_REDACTED>/6882: Connection refused
+
+PROBE     : node LIM COMPUTE_NODE_01:7869
+COMMAND   : timeout 6 bash -c 'exec 3<>/dev/tcp/COMPUTE_NODE_01/7869'
+LOCAL TIME: 2026-12-11 17:02:10 CET   UTC: 2026-12-11 16:02:10
+EXIT CODE : 1   (0 open, 1 refused, 124 timeout)
+OUTPUT    : bash: line 1: COMPUTE_NODE_01: Temporary failure in name resolution
+bash: line 1: /dev/tcp/COMPUTE_NODE_01/7869: Invalid argument
+
+PROBE     : node RES COMPUTE_NODE_01:6878
+COMMAND   : timeout 6 bash -c 'exec 3<>/dev/tcp/COMPUTE_NODE_01/6878'
+LOCAL TIME: 2026-12-11 17:02:10 CET   UTC: 2026-12-11 16:02:10
+EXIT CODE : 1   (0 open, 1 refused, 124 timeout)
+OUTPUT    : bash: line 1: COMPUTE_NODE_01: Temporary failure in name resolution
+bash: line 1: /dev/tcp/COMPUTE_NODE_01/6878: Invalid argument
+
+PROBE     : node SBD COMPUTE_NODE_01:6882
+COMMAND   : timeout 6 bash -c 'exec 3<>/dev/tcp/COMPUTE_NODE_01/6882'
+LOCAL TIME: 2026-12-11 17:02:10 CET   UTC: 2026-12-11 16:02:10
+EXIT CODE : 1   (0 open, 1 refused, 124 timeout)
+OUTPUT    : bash: line 1: COMPUTE_NODE_01: Temporary failure in name resolution
+bash: line 1: /dev/tcp/COMPUTE_NODE_01/6882: Invalid argument
+

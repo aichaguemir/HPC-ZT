@@ -1,0 +1,76 @@
+# p17_test4_failclosed  user=<USER>  start=2026-12-11T21:36:39Z
+
+=== 1. BEFORE: snapshot of LSF jobs (gateway still running)
+
+## command: docker exec hpc-fastapi python -c from app.services.ssh import run_ssh_command; from app.core.config import LSF_PATH; print(run_ssh_command(f'{LSF_PATH}/bjobs -u all -w -a 2>&1; true'))
+## date_utc: 2026-12-11T21:36:39Z
+No job found
+2026-12-11 21:36:41,477 - INFO - Connected (version 2.0, client OpenSSH_5.3)
+2026-12-11 21:36:47,469 - INFO - Authentication (password) successful!
+## exit_code: 0
+## job ids seen: 0; highest: None
+token obtained (not printed)
+
+=== 2. STOP the gateway
+
+## command: docker compose stop fastapi
+## date_utc: 2026-12-11T21:36:48Z
+ Container hpc-fastapi  Stopping
+ Container hpc-fastapi  Stopped
+## exit_code: 0
+
+## command: docker compose ps fastapi
+## date_utc: 2026-12-11T21:36:59Z
+NAME      IMAGE     COMMAND   SERVICE   CREATED   STATUS    PORTS
+## exit_code: 0
+
+=== 3. Submission attempts while the gateway is DOWN
+
+## command: POST https://localhost/api/v1/jobs/submit  (through nginx, as a user would)
+## date_utc: 2026-12-11T21:36:59Z
+http_status=502
+body=<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx/1.31.6</center>
+</body>
+</html>
+
+
+## command: POST https://localhost:8000/api/v1/jobs/submit  (straight to the gateway port)
+## date_utc: 2026-12-11T21:36:59Z
+no HTTP response: ConnectionError: HTTPSConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/v1/jobs/submit (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc5c9003ce0>: Faile
+
+=== 4. RESTART the gateway
+
+## command: docker compose start fastapi
+## date_utc: 2026-12-11T21:37:09Z
+ Container hpc-postgres  Waiting
+ Container hpc-postgres  Healthy
+ Container hpc-keycloak  Waiting
+ Container hpc-postgres  Waiting
+ Container hpc-postgres  Healthy
+ Container hpc-keycloak  Healthy
+ Container hpc-fastapi  Starting
+ Container hpc-fastapi  Started
+## exit_code: 0
+gateway answered http_status=401 (401 = alive)
+
+=== 5. AFTER: snapshot of LSF jobs
+
+## command: docker exec hpc-fastapi python -c from app.services.ssh import run_ssh_command; from app.core.config import LSF_PATH; print(run_ssh_command(f'{LSF_PATH}/bjobs -u all -w -a 2>&1; true'))
+## date_utc: 2026-12-11T21:37:19Z
+No job found
+2026-12-11 21:37:20,910 - INFO - Connected (version 2.0, client OpenSSH_5.3)
+2026-12-11 21:37:26,563 - INFO - Authentication (password) successful!
+## exit_code: 0
+## job ids seen: 0; highest: None
+
+=== RESULT
+submission attempts while down: {'via_nginx_443': 502, 'direct_8000': 0}
+new LSF job ids that appeared during the test: NONE
+PASS: no submission was accepted and no job reached LSF.
+# end=2026-12-11T21:37:27Z
+
+log file: results/p17_test4_failclosed_20261211T213639Z.log

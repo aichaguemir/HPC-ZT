@@ -1,0 +1,8 @@
+ATTEMPT   : sftp2_portal_user_master (retest, fixed HostKeyAlgorithms)
+COMMAND   : sftp -o HostKeyAlgorithms=+ssh-rsa -o PubkeyAcceptedKeyTypes=+ssh-rsa -o PreferredAuthentications=password,keyboard-interactive -o PubkeyAuthentication=no -o NumberOfPasswordPrompts=1 -o ConnectTimeout=15 -o StrictHostKeyChecking=accept-new <PORTAL_TEST_USER_REDACTED>@<LSF_MASTER_IP_REDACTED>
+LOCAL TIME: 2026-12-11 17:13:24 CET   UTC: 2026-12-11 16:13:24
+------------------------------------------------------------ output
+<PORTAL_TEST_USER_REDACTED>@<LSF_MASTER_IP_REDACTED>: Permission denied (publickey,gssapi-keyex,gssapi-with-mic,password).
+Connection closed.  
+Connection closed
+EXIT CODE : 0
