@@ -1,0 +1,1224 @@
+{
+  "script": "cert_eval_r2.py",
+  "command_line": "/home/aichaguemir/ubuntu_backup/secure-hpc-job-portal/datasets/cert_r4.2/.venv/bin/python cert_eval_r2.py --history-mode fixed --out-dir out_fixed",
+  "run_utc": "2026-12-11T09:29:18+00:00",
+  "git_commit": "22a8c5e74268d303620f31b2c5a9376d9e8b4b7e",
+  "parameters": {
+    "history_mode": "fixed",
+    "history_weeks": 4,
+    "r4_scale": 0.3,
+    "bootstrap_resamples": 1000,
+    "seed": 42,
+    "tau1": 0.12,
+    "tau2": 0.4,
+    "weights": {
+      "R1_baseline": 0.13,
+      "R2_device": 0.1,
+      "R3_geo": 0.18,
+      "R4_temporal": 0.04,
+      "R5_rate": 0.13,
+      "R6_cred": 0.35,
+      "S2_velocity": 0.07
+    },
+    "total_weight": 1.0
+  },
+  "inputs": {
+    "logon_csv": {
+      "path": "/home/aichaguemir/ubuntu_backup/secure-hpc-job-portal/datasets/cert_r4.2/r4.2/logon.csv",
+      "bytes": 58514706,
+      "sha256": "a770601339829d544535b3cb08b2f2020a1feaa81bd88cdbfc2d452444f12a13"
+    },
+    "insiders_csv": {
+      "path": "/home/aichaguemir/ubuntu_backup/secure-hpc-job-portal/datasets/cert_r4.2/answers/insiders.csv",
+      "bytes": 13792,
+      "sha256": "394202dfd70884edb61fc9ecde9f08d6f616700e4eee0984bf06a52d1a99d726"
+    }
+  },
+  "population": {
+    "users_in_logon_csv": 1000,
+    "malicious_in_insiders_csv_r4.2": 70,
+    "malicious_found_in_logon_csv": 70,
+    "benign_users": 930,
+    "malicious_by_scenario": {
+      "1": 30,
+      "2": 30,
+      "3": 10
+    },
+    "checklist_expected": {
+      "total": 1000,
+      "malicious": 70,
+      "benign": 930
+    },
+    "matches_checklist": true,
+    "labels_file": {
+      "duplicate_rows": 0,
+      "unparseable_rows": 0
+    },
+    "logon_file": {
+      "rows": 854859,
+      "logon_events": 470591,
+      "unparseable_dates": 0,
+      "first_event": "2010-01-02 06:49:00",
+      "last_event": "2011-05-17 06:43:35"
+    },
+    "week_grid_origin_monday": "2009-12-28"
+  },
+  "positive_week_accounting": {
+    "positive_weeks_in_answer_key": 322,
+    "scored_candidates": 322,
+    "dropped_in_history_period": 0,
+    "dropped_no_logons": 0,
+    "malicious_users_without_logons": 0
+  },
+  "results": {
+    "main": {
+      "n_user_weeks": 63238,
+      "n_positive_user_weeks": 322,
+      "n_users_with_scored_weeks": 1000,
+      "n_malicious_users_with_scored_weeks": 70,
+      "per_user_week": {
+        "engine": {
+          "confusion": {
+            "TP": 228,
+            "FP": 36292,
+            "TN": 26624,
+            "FN": 94
+          },
+          "TPR": {
+            "k": 228,
+            "n": 322,
+            "value": 0.7080745341614907,
+            "ci95_clopper_pearson": [
+              0.6551046198383057,
+              0.7571690793227476
+            ]
+          },
+          "recall": {
+            "k": 228,
+            "n": 322,
+            "value": 0.7080745341614907,
+            "ci95_clopper_pearson": [
+              0.6551046198383057,
+              0.7571690793227476
+            ]
+          },
+          "FPR": {
+            "k": 36292,
+            "n": 62916,
+            "value": 0.5768326021997584,
+            "ci95_clopper_pearson": [
+              0.5729606404070049,
+              0.5806974758471094
+            ]
+          },
+          "precision": {
+            "k": 228,
+            "n": 36520,
+            "value": 0.00624315443592552,
+            "ci95_clopper_pearson": [
+              0.005461089783197056,
+              0.007105221934333831
+            ]
+          },
+          "F1": {
+            "value": 0.012377178220509202,
+            "ci95": [
+              0.008718721600723275,
+              0.0162541640542372
+            ]
+          },
+          "ROC_AUC": {
+            "value": 0.5439646878081353,
+            "ci95": [
+              0.49791049210249805,
+              0.5893135113715364
+            ]
+          },
+          "bootstrap_resamples_used": 1000
+        },
+        "baseline_A": {
+          "confusion": {
+            "TP": 258,
+            "FP": 41471,
+            "TN": 21445,
+            "FN": 64
+          },
+          "TPR": {
+            "k": 258,
+            "n": 322,
+            "value": 0.8012422360248447,
+            "ci95_clopper_pearson": [
+              0.7534092424187694,
+              0.8434348913388974
+            ]
+          },
+          "recall": {
+            "k": 258,
+            "n": 322,
+            "value": 0.8012422360248447,
+            "ci95_clopper_pearson": [
+              0.7534092424187694,
+              0.8434348913388974
+            ]
+          },
+          "FPR": {
+            "k": 41471,
+            "n": 62916,
+            "value": 0.6591487062114565,
+            "ci95_clopper_pearson": [
+              0.6554297340612101,
+              0.6628529945041093
+            ]
+          },
+          "precision": {
+            "k": 258,
+            "n": 41729,
+            "value": 0.006182750605094778,
+            "ci95_clopper_pearson": [
+              0.0054531985188247326,
+              0.006982237197210883
+            ]
+          },
+          "F1": {
+            "value": 0.012270814011557395,
+            "ci95": [
+              0.008665049266357808,
+              0.016118946834120598
+            ]
+          },
+          "ROC_AUC": {
+            "value": 0.558648097887788,
+            "ci95": [
+              0.5023777846262392,
+              0.6099595784042376
+            ]
+          },
+          "bootstrap_resamples_used": 1000
+        },
+        "baseline_B": {
+          "confusion": {
+            "TP": 298,
+            "FP": 52491,
+            "TN": 10425,
+            "FN": 24
+          },
+          "TPR": {
+            "k": 298,
+            "n": 322,
+            "value": 0.9254658385093167,
+            "ci95_clopper_pearson": [
+              0.8911273652411864,
+              0.9516632309806435
+            ]
+          },
+          "recall": {
+            "k": 298,
+            "n": 322,
+            "value": 0.9254658385093167,
+            "ci95_clopper_pearson": [
+              0.8911273652411864,
+              0.9516632309806435
+            ]
+          },
+          "FPR": {
+            "k": 52491,
+            "n": 62916,
+            "value": 0.8343028800305169,
+            "ci95_clopper_pearson": [
+              0.83137425810487,
+              0.8372006334880848
+            ]
+          },
+          "precision": {
+            "k": 298,
+            "n": 52789,
+            "value": 0.005645115459660156,
+            "ci95_clopper_pearson": [
+              0.00502382759798171,
+              0.006321667695874601
+            ]
+          },
+          "F1": {
+            "value": 0.0112217807987046,
+            "ci95": [
+              0.008148054250645844,
+              0.014487963177812624
+            ]
+          },
+          "ROC_AUC": {
+            "value": 0.5768532597342646,
+            "ci95": [
+              0.526785653658131,
+              0.6238347369485567
+            ]
+          },
+          "bootstrap_resamples_used": 1000
+        }
+      },
+      "per_user": {
+        "engine": {
+          "confusion": {
+            "TP": 66,
+            "FP": 733,
+            "TN": 197,
+            "FN": 4
+          },
+          "TPR": {
+            "k": 66,
+            "n": 70,
+            "value": 0.9428571428571428,
+            "ci95_clopper_pearson": [
+              0.8601058259020212,
+              0.9842129178467568
+            ]
+          },
+          "recall": {
+            "k": 66,
+            "n": 70,
+            "value": 0.9428571428571428,
+            "ci95_clopper_pearson": [
+              0.8601058259020212,
+              0.9842129178467568
+            ]
+          },
+          "FPR": {
+            "k": 733,
+            "n": 930,
+            "value": 0.7881720430107527,
+            "ci95_clopper_pearson": [
+              0.7604808042927338,
+              0.814024311745813
+            ]
+          },
+          "precision": {
+            "k": 66,
+            "n": 799,
+            "value": 0.08260325406758448,
+            "ci95_clopper_pearson": [
+              0.06445908394192106,
+              0.10389457365512905
+            ]
+          },
+          "F1": {
+            "value": 0.1518987341772152,
+            "ci95": [
+              0.12009006928406467,
+              0.1837021787613656
+            ]
+          },
+          "ROC_AUC": {
+            "value": 0.6204147465437788,
+            "ci95": [
+              0.5589394746001125,
+              0.679326245015648
+            ]
+          },
+          "bootstrap_resamples_used": 1000
+        },
+        "baseline_A": {
+          "confusion": {
+            "TP": 67,
+            "FP": 761,
+            "TN": 169,
+            "FN": 3
+          },
+          "TPR": {
+            "k": 67,
+            "n": 70,
+            "value": 0.9571428571428572,
+            "ci95_clopper_pearson": [
+              0.8798213946734135,
+              0.991073095922341
+            ]
+          },
+          "recall": {
+            "k": 67,
+            "n": 70,
+            "value": 0.9571428571428572,
+            "ci95_clopper_pearson": [
+              0.8798213946734135,
+              0.991073095922341
+            ]
+          },
+          "FPR": {
+            "k": 761,
+            "n": 930,
+            "value": 0.8182795698924731,
+            "ci95_clopper_pearson": [
+              0.7919636636384051,
+              0.8425612562893245
+            ]
+          },
+          "precision": {
+            "k": 67,
+            "n": 828,
+            "value": 0.08091787439613526,
+            "ci95_clopper_pearson": [
+              0.0632580373673233,
+              0.10162606823448038
+            ]
+          },
+          "F1": {
+            "value": 0.1492204899777283,
+            "ci95": [
+              0.11777274454723516,
+              0.1802247367593902
+            ]
+          },
+          "ROC_AUC": {
+            "value": 0.6512672811059907,
+            "ci95": [
+              0.593455085613732,
+              0.7081692522942037
+            ]
+          },
+          "bootstrap_resamples_used": 1000
+        },
+        "baseline_B": {
+          "confusion": {
+            "TP": 70,
+            "FP": 928,
+            "TN": 2,
+            "FN": 0
+          },
+          "TPR": {
+            "k": 70,
+            "n": 70,
+            "value": 1.0,
+            "ci95_clopper_pearson": [
+              0.9486662028489763,
+              1.0
+            ]
+          },
+          "recall": {
+            "k": 70,
+            "n": 70,
+            "value": 1.0,
+            "ci95_clopper_pearson": [
+              0.9486662028489763,
+              1.0
+            ]
+          },
+          "FPR": {
+            "k": 928,
+            "n": 930,
+            "value": 0.9978494623655914,
+            "ci95_clopper_pearson": [
+              0.9922533094863599,
+              0.9997394537260049
+            ]
+          },
+          "precision": {
+            "k": 70,
+            "n": 998,
+            "value": 0.07014028056112225,
+            "ci95_clopper_pearson": [
+              0.05508251720808055,
+              0.08779014234638725
+            ]
+          },
+          "F1": {
+            "value": 0.13108614232209737,
+            "ci95": [
+              0.10423264765811718,
+              0.15838302314331543
+            ]
+          },
+          "ROC_AUC": {
+            "value": 0.6365591397849463,
+            "ci95": [
+              0.5837041824250137,
+              0.6843863744178686
+            ]
+          },
+          "bootstrap_resamples_used": 1000
+        }
+      },
+      "malicious_users_by_scenario_engine": {
+        "1": {
+          "users": 30,
+          "flagged_any_week": 30,
+          "flagged_in_malicious_week": 29
+        },
+        "2": {
+          "users": 30,
+          "flagged_any_week": 26,
+          "flagged_in_malicious_week": 25
+        },
+        "3": {
+          "users": 10,
+          "flagged_any_week": 10,
+          "flagged_in_malicious_week": 10
+        }
+      },
+      "note": "Per user-week Clopper-Pearson intervals treat weeks as independent and are optimistic; F1 and AUC intervals are user-cluster bootstrap. Per-user results are the cleaner unit.",
+      "users_without_scored_weeks": 0
+    },
+    "r6proxy": {
+      "n_user_weeks": 63238,
+      "n_positive_user_weeks": 322,
+      "n_users_with_scored_weeks": 1000,
+      "n_malicious_users_with_scored_weeks": 70,
+      "per_user_week": {
+        "engine": {
+          "confusion": {
+            "TP": 230,
+            "FP": 36648,
+            "TN": 26268,
+            "FN": 92
+          },
+          "TPR": {
+            "k": 230,
+            "n": 322,
+            "value": 0.7142857142857143,
+            "ci95_clopper_pearson": [
+              0.6615710071672722,
+              0.7630083935170026
+            ]
+          },
+          "recall": {
+            "k": 230,
+            "n": 322,
+            "value": 0.7142857142857143,
+            "ci95_clopper_pearson": [
+              0.6615710071672722,
+              0.7630083935170026
+            ]
+          },
+          "FPR": {
+            "k": 36648,
+            "n": 62916,
+            "value": 0.5824909403013542,
+            "ci95_clopper_pearson": [
+              0.5786258527412578,
+              0.5863484176711675
+            ]
+          },
+          "precision": {
+            "k": 230,
+            "n": 36878,
+            "value": 0.006236780736482456,
+            "ci95_clopper_pearson": [
+              0.005458803515742358,
+              0.007093977767976814
+            ]
+          },
+          "F1": {
+            "value": 0.012365591397849462,
+            "ci95": [
+              0.008668418622158053,
+              0.016399688467137373
+            ]
+          },
+          "ROC_AUC": {
+            "value": 0.5511814727632506,
+            "ci95": [
+              0.5040962586248237,
+              0.5991773845926038
+            ]
+          },
+          "bootstrap_resamples_used": 1000
+        },
+        "baseline_A": {
+          "confusion": {
+            "TP": 258,
+            "FP": 41471,
+            "TN": 21445,
+            "FN": 64
+          },
+          "TPR": {
+            "k": 258,
+            "n": 322,
+            "value": 0.8012422360248447,
+            "ci95_clopper_pearson": [
+              0.7534092424187694,
+              0.8434348913388974
+            ]
+          },
+          "recall": {
+            "k": 258,
+            "n": 322,
+            "value": 0.8012422360248447,
+            "ci95_clopper_pearson": [
+              0.7534092424187694,
+              0.8434348913388974
+            ]
+          },
+          "FPR": {
+            "k": 41471,
+            "n": 62916,
+            "value": 0.6591487062114565,
+            "ci95_clopper_pearson": [
+              0.6554297340612101,
+              0.6628529945041093
+            ]
+          },
+          "precision": {
+            "k": 258,
+            "n": 41729,
+            "value": 0.006182750605094778,
+            "ci95_clopper_pearson": [
+              0.0054531985188247326,
+              0.006982237197210883
+            ]
+          },
+          "F1": {
+            "value": 0.012270814011557395,
+            "ci95": [
+              0.008632926144801722,
+              0.016336929971420357
+            ]
+          },
+          "ROC_AUC": {
+            "value": 0.5572796164382047,
+            "ci95": [
+              0.5065964037760838,
+              0.6067081487331406
+            ]
+          },
+          "bootstrap_resamples_used": 1000
+        },
+        "baseline_B": {
+          "confusion": {
+            "TP": 298,
+            "FP": 52491,
+            "TN": 10425,
+            "FN": 24
+          },
+          "TPR": {
+            "k": 298,
+            "n": 322,
+            "value": 0.9254658385093167,
+            "ci95_clopper_pearson": [
+              0.8911273652411864,
+              0.9516632309806435
+            ]
+          },
+          "recall": {
+            "k": 298,
+            "n": 322,
+            "value": 0.9254658385093167,
+            "ci95_clopper_pearson": [
+              0.8911273652411864,
+              0.9516632309806435
+            ]
+          },
+          "FPR": {
+            "k": 52491,
+            "n": 62916,
+            "value": 0.8343028800305169,
+            "ci95_clopper_pearson": [
+              0.83137425810487,
+              0.8372006334880848
+            ]
+          },
+          "precision": {
+            "k": 298,
+            "n": 52789,
+            "value": 0.005645115459660156,
+            "ci95_clopper_pearson": [
+              0.00502382759798171,
+              0.006321667695874601
+            ]
+          },
+          "F1": {
+            "value": 0.0112217807987046,
+            "ci95": [
+              0.008159181936018448,
+              0.014583623207640522
+            ]
+          },
+          "ROC_AUC": {
+            "value": 0.5768532597342646,
+            "ci95": [
+              0.5306542507669011,
+              0.6262594891347001
+            ]
+          },
+          "bootstrap_resamples_used": 1000
+        }
+      },
+      "per_user": {
+        "engine": {
+          "confusion": {
+            "TP": 66,
+            "FP": 739,
+            "TN": 191,
+            "FN": 4
+          },
+          "TPR": {
+            "k": 66,
+            "n": 70,
+            "value": 0.9428571428571428,
+            "ci95_clopper_pearson": [
+              0.8601058259020212,
+              0.9842129178467568
+            ]
+          },
+          "recall": {
+            "k": 66,
+            "n": 70,
+            "value": 0.9428571428571428,
+            "ci95_clopper_pearson": [
+              0.8601058259020212,
+              0.9842129178467568
+            ]
+          },
+          "FPR": {
+            "k": 739,
+            "n": 930,
+            "value": 0.7946236559139785,
+            "ci95_clopper_pearson": [
+              0.7672080364706273,
+              0.8201585793688911
+            ]
+          },
+          "precision": {
+            "k": 66,
+            "n": 805,
+            "value": 0.08198757763975155,
+            "ci95_clopper_pearson": [
+              0.06397427788165008,
+              0.10312917774048594
+            ]
+          },
+          "F1": {
+            "value": 0.15085714285714286,
+            "ci95": [
+              0.11912739322533136,
+              0.18201766706091072
+            ]
+          },
+          "ROC_AUC": {
+            "value": 0.6213824884792627,
+            "ci95": [
+              0.564402935375772,
+              0.6784752424033835
+            ]
+          },
+          "bootstrap_resamples_used": 1000
+        },
+        "baseline_A": {
+          "confusion": {
+            "TP": 67,
+            "FP": 761,
+            "TN": 169,
+            "FN": 3
+          },
+          "TPR": {
+            "k": 67,
+            "n": 70,
+            "value": 0.9571428571428572,
+            "ci95_clopper_pearson": [
+              0.8798213946734135,
+              0.991073095922341
+            ]
+          },
+          "recall": {
+            "k": 67,
+            "n": 70,
+            "value": 0.9571428571428572,
+            "ci95_clopper_pearson": [
+              0.8798213946734135,
+              0.991073095922341
+            ]
+          },
+          "FPR": {
+            "k": 761,
+            "n": 930,
+            "value": 0.8182795698924731,
+            "ci95_clopper_pearson": [
+              0.7919636636384051,
+              0.8425612562893245
+            ]
+          },
+          "precision": {
+            "k": 67,
+            "n": 828,
+            "value": 0.08091787439613526,
+            "ci95_clopper_pearson": [
+              0.0632580373673233,
+              0.10162606823448038
+            ]
+          },
+          "F1": {
+            "value": 0.1492204899777283,
+            "ci95": [
+              0.11750419911436862,
+              0.17940343000808118
+            ]
+          },
+          "ROC_AUC": {
+            "value": 0.6230721966205837,
+            "ci95": [
+              0.5676158092101398,
+              0.6805048809941137
+            ]
+          },
+          "bootstrap_resamples_used": 1000
+        },
+        "baseline_B": {
+          "confusion": {
+            "TP": 70,
+            "FP": 928,
+            "TN": 2,
+            "FN": 0
+          },
+          "TPR": {
+            "k": 70,
+            "n": 70,
+            "value": 1.0,
+            "ci95_clopper_pearson": [
+              0.9486662028489763,
+              1.0
+            ]
+          },
+          "recall": {
+            "k": 70,
+            "n": 70,
+            "value": 1.0,
+            "ci95_clopper_pearson": [
+              0.9486662028489763,
+              1.0
+            ]
+          },
+          "FPR": {
+            "k": 928,
+            "n": 930,
+            "value": 0.9978494623655914,
+            "ci95_clopper_pearson": [
+              0.9922533094863599,
+              0.9997394537260049
+            ]
+          },
+          "precision": {
+            "k": 70,
+            "n": 998,
+            "value": 0.07014028056112225,
+            "ci95_clopper_pearson": [
+              0.05508251720808055,
+              0.08779014234638725
+            ]
+          },
+          "F1": {
+            "value": 0.13108614232209737,
+            "ci95": [
+              0.10446096001124464,
+              0.15711645101663585
+            ]
+          },
+          "ROC_AUC": {
+            "value": 0.6365591397849463,
+            "ci95": [
+              0.5847198057609614,
+              0.6839616165104682
+            ]
+          },
+          "bootstrap_resamples_used": 1000
+        }
+      },
+      "malicious_users_by_scenario_engine": {
+        "1": {
+          "users": 30,
+          "flagged_any_week": 30,
+          "flagged_in_malicious_week": 29
+        },
+        "2": {
+          "users": 30,
+          "flagged_any_week": 26,
+          "flagged_in_malicious_week": 26
+        },
+        "3": {
+          "users": 10,
+          "flagged_any_week": 10,
+          "flagged_in_malicious_week": 10
+        }
+      },
+      "note": "Per user-week Clopper-Pearson intervals treat weeks as independent and are optimistic; F1 and AUC intervals are user-cluster bootstrap. Per-user results are the cleaner unit.",
+      "users_without_scored_weeks": 0
+    },
+    "ablation_r2_r4": {
+      "n_user_weeks": 63238,
+      "n_positive_user_weeks": 322,
+      "n_users_with_scored_weeks": 1000,
+      "n_malicious_users_with_scored_weeks": 70,
+      "per_user_week": {
+        "engine": {
+          "confusion": {
+            "TP": 22,
+            "FP": 2110,
+            "TN": 60806,
+            "FN": 300
+          },
+          "TPR": {
+            "k": 22,
+            "n": 322,
+            "value": 0.06832298136645963,
+            "ci95_clopper_pearson": [
+              0.043309773599862135,
+              0.1016169587489186
+            ]
+          },
+          "recall": {
+            "k": 22,
+            "n": 322,
+            "value": 0.06832298136645963,
+            "ci95_clopper_pearson": [
+              0.043309773599862135,
+              0.1016169587489186
+            ]
+          },
+          "FPR": {
+            "k": 2110,
+            "n": 62916,
+            "value": 0.03353677919766037,
+            "ci95_clopper_pearson": [
+              0.03214361775283236,
+              0.03497317756694402
+            ]
+          },
+          "precision": {
+            "k": 22,
+            "n": 2132,
+            "value": 0.010318949343339587,
+            "ci95_clopper_pearson": [
+              0.0064778114920230655,
+              0.015581552980156585
+            ]
+          },
+          "F1": {
+            "value": 0.017929910350448247,
+            "ci95": [
+              0.006185808482267278,
+              0.03676633795224656
+            ]
+          },
+          "ROC_AUC": {
+            "value": 0.5524743333218816,
+            "ci95": [
+              0.5168876035168019,
+              0.5977210776761254
+            ]
+          },
+          "bootstrap_resamples_used": 1000
+        },
+        "baseline_A": {
+          "confusion": {
+            "TP": 34,
+            "FP": 4060,
+            "TN": 58856,
+            "FN": 288
+          },
+          "TPR": {
+            "k": 34,
+            "n": 322,
+            "value": 0.10559006211180125,
+            "ci95_clopper_pearson": [
+              0.07423994560960688,
+              0.14441878730830096
+            ]
+          },
+          "recall": {
+            "k": 34,
+            "n": 322,
+            "value": 0.10559006211180125,
+            "ci95_clopper_pearson": [
+              0.07423994560960688,
+              0.14441878730830096
+            ]
+          },
+          "FPR": {
+            "k": 4060,
+            "n": 62916,
+            "value": 0.06453048509123276,
+            "ci95_clopper_pearson": [
+              0.06262281613687314,
+              0.0664784382948074
+            ]
+          },
+          "precision": {
+            "k": 34,
+            "n": 4094,
+            "value": 0.008304836345872008,
+            "ci95_clopper_pearson": [
+              0.005758000714077423,
+              0.011586009040037192
+            ]
+          },
+          "F1": {
+            "value": 0.015398550724637682,
+            "ci95": [
+              0.007447724166209186,
+              0.025743017415811524
+            ]
+          },
+          "ROC_AUC": {
+            "value": 0.552557160903486,
+            "ci95": [
+              0.5169853940588588,
+              0.5978855773445257
+            ]
+          },
+          "bootstrap_resamples_used": 1000
+        },
+        "baseline_B": {
+          "confusion": {
+            "TP": 64,
+            "FP": 5752,
+            "TN": 57164,
+            "FN": 258
+          },
+          "TPR": {
+            "k": 64,
+            "n": 322,
+            "value": 0.19875776397515527,
+            "ci95_clopper_pearson": [
+              0.15656510866110257,
+              0.2465907575812306
+            ]
+          },
+          "recall": {
+            "k": 64,
+            "n": 322,
+            "value": 0.19875776397515527,
+            "ci95_clopper_pearson": [
+              0.15656510866110257,
+              0.2465907575812306
+            ]
+          },
+          "FPR": {
+            "k": 5752,
+            "n": 62916,
+            "value": 0.09142348528196326,
+            "ci95_clopper_pearson": [
+              0.08918237263713678,
+              0.0937023640341699
+            ]
+          },
+          "precision": {
+            "k": 64,
+            "n": 5816,
+            "value": 0.011004126547455296,
+            "ci95_clopper_pearson": [
+              0.008484544798236121,
+              0.014030574214804756
+            ]
+          },
+          "F1": {
+            "value": 0.020853698273053112,
+            "ci95": [
+              0.013003370884767426,
+              0.03024950780012326
+            ]
+          },
+          "ROC_AUC": {
+            "value": 0.5532221015183806,
+            "ci95": [
+              0.5173748692866447,
+              0.5989138928642456
+            ]
+          },
+          "bootstrap_resamples_used": 1000
+        }
+      },
+      "per_user": {
+        "engine": {
+          "confusion": {
+            "TP": 13,
+            "FP": 41,
+            "TN": 889,
+            "FN": 57
+          },
+          "TPR": {
+            "k": 13,
+            "n": 70,
+            "value": 0.18571428571428572,
+            "ci95_clopper_pearson": [
+              0.10276108170170244,
+              0.2966147501850478
+            ]
+          },
+          "recall": {
+            "k": 13,
+            "n": 70,
+            "value": 0.18571428571428572,
+            "ci95_clopper_pearson": [
+              0.10276108170170244,
+              0.2966147501850478
+            ]
+          },
+          "FPR": {
+            "k": 41,
+            "n": 930,
+            "value": 0.04408602150537634,
+            "ci95_clopper_pearson": [
+              0.03181960961935814,
+              0.05933497712053587
+            ]
+          },
+          "precision": {
+            "k": 13,
+            "n": 54,
+            "value": 0.24074074074074073,
+            "ci95_clopper_pearson": [
+              0.1348634212724612,
+              0.3764052458340096
+            ]
+          },
+          "F1": {
+            "value": 0.20967741935483872,
+            "ci95": [
+              0.11005262783585805,
+              0.3000187969924812
+            ]
+          },
+          "ROC_AUC": {
+            "value": 0.6744470046082949,
+            "ci95": [
+              0.6125562450313429,
+              0.7374360818566055
+            ]
+          },
+          "bootstrap_resamples_used": 1000
+        },
+        "baseline_A": {
+          "confusion": {
+            "TP": 26,
+            "FP": 186,
+            "TN": 744,
+            "FN": 44
+          },
+          "TPR": {
+            "k": 26,
+            "n": 70,
+            "value": 0.37142857142857144,
+            "ci95_clopper_pearson": [
+              0.25886980449226826,
+              0.4952341373566867
+            ]
+          },
+          "recall": {
+            "k": 26,
+            "n": 70,
+            "value": 0.37142857142857144,
+            "ci95_clopper_pearson": [
+              0.25886980449226826,
+              0.4952341373566867
+            ]
+          },
+          "FPR": {
+            "k": 186,
+            "n": 930,
+            "value": 0.2,
+            "ci95_clopper_pearson": [
+              0.17473725886523928,
+              0.22717825235373162
+            ]
+          },
+          "precision": {
+            "k": 26,
+            "n": 212,
+            "value": 0.12264150943396226,
+            "ci95_clopper_pearson": [
+              0.08170020281343943,
+              0.1745152787894383
+            ]
+          },
+          "F1": {
+            "value": 0.18439716312056736,
+            "ci95": [
+              0.12361922503725783,
+              0.249085516559565
+            ]
+          },
+          "ROC_AUC": {
+            "value": 0.6757987711213518,
+            "ci95": [
+              0.6138606062881614,
+              0.7403249188441082
+            ]
+          },
+          "bootstrap_resamples_used": 1000
+        },
+        "baseline_B": {
+          "confusion": {
+            "TP": 43,
+            "FP": 224,
+            "TN": 706,
+            "FN": 27
+          },
+          "TPR": {
+            "k": 43,
+            "n": 70,
+            "value": 0.6142857142857143,
+            "ci95_clopper_pearson": [
+              0.4902994257045006,
+              0.7282799549301576
+            ]
+          },
+          "recall": {
+            "k": 43,
+            "n": 70,
+            "value": 0.6142857142857143,
+            "ci95_clopper_pearson": [
+              0.4902994257045006,
+              0.7282799549301576
+            ]
+          },
+          "FPR": {
+            "k": 224,
+            "n": 930,
+            "value": 0.24086021505376345,
+            "ci95_clopper_pearson": [
+              0.2136967595305186,
+              0.2696754756426924
+            ]
+          },
+          "precision": {
+            "k": 43,
+            "n": 267,
+            "value": 0.16104868913857678,
+            "ci95_clopper_pearson": [
+              0.11907007199796564,
+              0.21073668886059282
+            ]
+          },
+          "F1": {
+            "value": 0.2551928783382789,
+            "ci95": [
+              0.19371394230769232,
+              0.31579747240441525
+            ]
+          },
+          "ROC_AUC": {
+            "value": 0.6926344086021505,
+            "ci95": [
+              0.6306936943996988,
+              0.7569158922884675
+            ]
+          },
+          "bootstrap_resamples_used": 1000
+        }
+      },
+      "malicious_users_by_scenario_engine": {
+        "1": {
+          "users": 30,
+          "flagged_any_week": 2,
+          "flagged_in_malicious_week": 2
+        },
+        "2": {
+          "users": 30,
+          "flagged_any_week": 1,
+          "flagged_in_malicious_week": 1
+        },
+        "3": {
+          "users": 10,
+          "flagged_any_week": 10,
+          "flagged_in_malicious_week": 10
+        }
+      },
+      "note": "Per user-week Clopper-Pearson intervals treat weeks as independent and are optimistic; F1 and AUC intervals are user-cluster bootstrap. Per-user results are the cleaner unit.",
+      "users_without_scored_weeks": 0
+    }
+  }
+}
