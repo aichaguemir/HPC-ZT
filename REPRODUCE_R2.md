@@ -13,7 +13,7 @@ The latency run of 11 Dec 2026 used the Docker image `secure-hpc-job-portal-fast
 
 ## 1. CMU CERT r4.2 (Section 9.6)
 
-The dataset is a separate download (`logon.csv` and `answers/insiders.csv`).
+The dataset is a separate download, not included here: CMU CERT r4.2 (Insider Threat Test Dataset, KiltHub: https://kilthub.cmu.edu/articles/dataset/Insider_Threat_Test_Dataset/12841247). Use `logon.csv` from release r4.2 and `answers/insiders.csv`.
 
     python3 datasets/cert_r4.2/cert_eval_r2.py \
         --logon <path>/logon.csv --labels <path>/insiders.csv \
